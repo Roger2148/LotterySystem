@@ -1,0 +1,10 @@
+Name,P1,P2,P3,P4,P5,P6,P7,P8,P9,ok_anywhere
+Alice,,,,,2,,9,,1,false
+Bob,,,,9,,,8,,1,false
+Carol,9,,1,2,,,,,,false
+Dave,9,1,,,,,,8,,false
+Eve,,,,,,,,9,1,true
+Frank,,1,,2,,9,,,,false
+Grace,,,,,,,,,,true
+Hiro,,1,,,,9,2,,,false
+Iris,9,,1,,,,,,,true

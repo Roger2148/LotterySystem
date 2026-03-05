@@ -1,0 +1,14 @@
+timestamp_utc: 2026-03-05T16:28:10.872529+00:00
+hungarian_primary_cost: linear
+hungarian_costs: linear, quadratic
+hungarian_random_tie_break: True
+hungarian_seed: 23
+temperature_c: N/A
+humidity_pct: N/A
+raw_seed_product: N/A
+scipy_available: False
+note: Hungarian primary cost result is binding.
+hungarian_linear_row_order: Grace, Frank, Hiro, Dave, Carol, Iris, Alice, Bob, Eve
+hungarian_linear_col_order: P5, P6, P7, P2, P1, P8, P9, P4, P3
+hungarian_quadratic_row_order: Dave, Alice, Hiro, Eve, Frank, Iris, Bob, Carol, Grace
+hungarian_quadratic_col_order: P2, P7, P9, P8, P4, P1, P6, P5, P3
